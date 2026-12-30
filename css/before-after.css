@@ -16,7 +16,8 @@
 
 .before-after-grid {
     display: grid;
-    gap: 20px;
+    gap: 10px;
+    padding: 7px;
 }
 
 .before-after-item {
